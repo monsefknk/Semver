@@ -1,5 +1,6 @@
 # Semver 🏷️ — semantic versions, done by the spec
 
+[![CI](https://github.com/monsefknk/Semver/actions/workflows/ci.yml/badge.svg)](https://github.com/monsefknk/Semver/actions/workflows/ci.yml)
 ![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)
 ![SemVer 2.0.0](https://img.shields.io/badge/SemVer-2.0.0-3F4551)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
